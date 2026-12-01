@@ -106,11 +106,9 @@ Desenvolvedor Full Stack com foco em backend, arquitetura de software e automaç
 ## 📊 Atividade no GitHub
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=BrenoOF&show_icons=true&hide_border=true&bg_color=130552&title_color=e70b90&icon_color=e70b90&text_color=ffffff" alt="Estatísticas do GitHub" />
   <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrenoOF&layout=compact&hide_border=true&bg_color=130552&title_color=e70b90&text_color=ffffff" alt="Linguagens dos repositórios" />
   <br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=BrenoOF&background=130552&border=65026d&ring=e70b90&fire=e70b90&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e70b90&sideLabels=ffffff&dates=cccccc" alt="Sequência de contribuições" />
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=BrenoOF&bg_color=130552&color=ffffff&line=e70b90&point=ffffff&area=true&hide_border=true" alt="Gráfico de contribuições" />
 </div>
 
 ---
